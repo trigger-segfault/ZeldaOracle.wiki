@@ -15,7 +15,7 @@ Braces should be used on single-line blocks on a case-by-case basis for what mak
 
 ## Comments
 
-* Periods should be used for longer comments or multi-sentence comments. They should be left out otherwise.
+* Periods should be used for longer comments or multi-sentence comments; They should be left out otherwise.
 
 ## New Lines
 
