@@ -6,6 +6,7 @@
 * [Amusing bug with Roc's Feather](https://gfycat.com/MisguidedHealthyBaboon)
 * [Overworld to Forest room transition (horizontal)](https://gfycat.com/PartialMeaslyHoneyeater)
 * [Overworld to Forest room transition (vertical)](https://gfycat.com/LightKeyImperialeagle)
+* [Ledge super jump bug](https://gfycat.com/PaltryPartialHound)
 
 ## Images & Albums
 
