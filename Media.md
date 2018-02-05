@@ -4,8 +4,8 @@
 
 * [Disappearing Platforms and Death by Falling](https://gfycat.com/OpulentThatBagworm)
 * [Amusing bug with Roc's Feather](https://gfycat.com/MisguidedHealthyBaboon)
-* [Overworld to Forest room transition](https://gfycat.com/HeavenlyOfficialApisdorsatalaboriosa)
-* [Overworld to Forest room transition (2 frames per palette change like the game does)](https://gfycat.com/EmptyFrigidAddax)
+* [Overworld to Forest room transition (horizontal)](https://gfycat.com/PartialMeaslyHoneyeater)
+* [Overworld to Forest room transition (vertical)](https://gfycat.com/LightKeyImperialeagle)
 
 ## Images & Albums
 
