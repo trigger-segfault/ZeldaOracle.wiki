@@ -12,6 +12,6 @@
 ## Images & Albums
 
 * [Map of Temple of Seasons restored to Holodrum](https://imgur.com/a/UVBas)
-* [List of Tiles (as of 2/4/2018)](https://i.imgur.com/X5HvFK3.png)
+* [List of tiles (as of 2/4/2018)](https://i.imgur.com/X5HvFK3.png)
 * [World Editor](https://imgur.com/a/ytwpF)
 * [Conscript Designer (our resource editor)](https://i.imgur.com/V6sA4s5.png)
