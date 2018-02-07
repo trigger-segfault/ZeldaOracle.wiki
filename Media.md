@@ -7,7 +7,7 @@
 * [Overworld to Forest room transition (horizontal)](https://gfycat.com/PartialMeaslyHoneyeater)
 * [Overworld to Forest room transition (vertical)](https://gfycat.com/LightKeyImperialeagle)
 * [Ledge super jump bug](https://gfycat.com/PaltryPartialHound)
-* [Trashing your opinion](https://gfycat.com/upload/results) | [Shorter version](https://gfycat.com/JadedPowerfulAmericanrobin) | [Shorter gif version](https://i.imgur.com/vQiwxG2.gif)
+* [Trashing your opinion](https://gfycat.com/LimpJovialHusky) | [Shorter version](https://gfycat.com/JadedPowerfulAmericanrobin) | [Shorter gif version](https://i.imgur.com/vQiwxG2.gif)
 
 ## Images & Albums
 
