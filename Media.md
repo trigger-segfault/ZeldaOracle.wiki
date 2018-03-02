@@ -3,7 +3,7 @@
 ## Videos & Gifs
 
 * [Disappearing Platforms and Death by Falling](https://gfycat.com/OpulentThatBagworm)
-* [Amusing bug with Roc's Feather](https://gfycat.com/MisguidedHealthyBaboon)
+* [Amusing bug with Roc's Feather](https://gfycat.com/MisguidedHealthyBaboon) (Sadly fixed now)
 * [Overworld to Forest room transition (horizontal)](https://gfycat.com/PartialMeaslyHoneyeater)
 * [Overworld to Forest room transition (vertical)](https://gfycat.com/LightKeyImperialeagle)
 * [Ledge super jump bug](https://gfycat.com/PaltryPartialHound)
